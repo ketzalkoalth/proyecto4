@@ -1,0 +1,257 @@
+/* ===== RESET Y CONFIGURACIÓN GLOBAL ===== */
+* {
+    margin: 0;
+    /* Elimina todos los márgenes por defecto */
+    padding: 0;
+    /* Elimina todos los paddings por defecto */
+    box-sizing: border-box;
+    /* Padding y borde incluidos en el width/height */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* Define la familia de fuentes para toda la página */
+}
+
+/* ===== ESTILOS DEL CUERPO ===== */
+body {
+    background-color: #fff; 
+    /* Fondo blanco para el cuerpo */
+    color: #333;
+    /* Color del texto principal */
+    line-height: 1.6;
+    /* Espaciado entre líneas para mejor legibilidad */
+    padding: 20px;
+    /* Espacio interno alrededor del contenido */
+}
+
+/* ===== CONTENEDOR PRINCIPAL ===== */
+.container {
+    max-width: 800px;
+    /* Ancho máximo del contenido */
+    margin: 0 auto;
+    /* Centra el contenedor horizontalmente */
+    background-color: white;
+    /* Fondo blanco para el contenido */
+    border-radius: 12px;
+    /* Esquinas redondeadas */
+    box-shadow: 0 0 0 1px #e0e0e0; 
+    /* Borde sutil gris claro para efecto de marco */
+    padding: 40px;
+    /* Espacio interno del contenedor */
+}
+
+/* ===== ENCABEZADO ===== */
+header {
+    text-align: center;
+    /* Centra el texto del encabezado */
+    margin-bottom: 40px;
+    /* Espacio debajo del encabezado */
+}
+
+h1 {
+    font-size: 2.5rem;
+    /* Tamaño grande para el título principal */
+    color: #333; 
+    /* Color oscuro para el título */
+    margin-bottom: 10px;
+    /* Espacio debajo del título */
+}
+
+.subtitle {
+    color: #a0a0a0; 
+    /* Color gris claro para el subtítulo */
+    font-size: 1.1rem;
+    /* Tamaño de fuente ligeramente mayor */
+    font-weight: 300; 
+    /* Fuente más delgada para el subtítulo */
+}
+
+/* ===== LÍNEA DE TIEMPO ===== */
+.timeline {
+    position: relative;
+    /* Permite posicionar elementos hijos de forma absoluta */
+    margin: 30px 0; 
+    /* Margen vertical reducido para ser más compacto */
+    padding-left: 170px; 
+    /* Empuja el contenido y la línea al centro */
+}
+
+.timeline::before {
+    content: '';
+    /* Crea un elemento pseudo para la línea */
+    position: absolute;
+    /* Posiciona la línea de forma absoluta */
+    left: 150px; 
+    /* Mueve la línea al centro, ajustando con el padding */
+    top: 0;
+    /* Comienza desde la parte superior */
+    bottom: 0;
+    /* Se extiende hasta la parte inferior */
+    width: 2px;
+    /* Grosor de la línea */
+    background-color: #e0e0e0;
+    /* Color gris claro para la línea */
+}
+
+/* ===== ELEMENTOS INDIVIDUALES DE LA LÍNEA DE TIEMPO ===== */
+.timeline-item {
+    display: flex;
+    /* Usa flexbox para alinear fecha y contenido */
+    margin-bottom: 30px;
+    /* Espacio entre elementos */
+    position: relative;
+    /* Contexto de posicionamiento para elementos hijos */
+}
+
+.timeline-date {
+    width: 150px; 
+    /* Ancho para la columna de las fechas */
+    font-weight: 400; 
+    /* Texto normal */
+    color: #a0a0a0; 
+    /* Color gris claro para las fechas */
+    padding-right: 20px;
+    /* Espacio a la derecha de la fecha */
+    text-align: right;
+    /* Alinea el texto a la derecha */
+    flex-shrink: 0;
+    /* Evita que la fecha se reduzca */
+    line-height: 2; 
+    /* Alineación vertical del texto con el punto */
+    white-space: nowrap; 
+    /* Fuerza a que el texto no se divida en varias líneas */
+    position: relative; 
+    /* Necesario para posicionar el punto de forma absoluta */
+}
+
+/* Pseudo-elemento para el punto de la línea de tiempo, posicionado en la fecha */
+.timeline-date::after {
+    content: '';
+    /* Crea el punto de la línea de tiempo */
+    position: absolute;
+    /* Posiciona el punto de forma absoluta */
+    right: -17px; 
+    /* Posición a la derecha de la fecha para separación */
+    top: 10px; 
+    /* Ajuste vertical para centrar con el texto */
+    width: 10px; 
+    /* Tamaño del punto */
+    height: 10px; 
+    /* Tamaño del punto */
+    border-radius: 50%;
+    /* Forma circular */
+    background-color: #333; 
+    /* Color negro/gris oscuro para el punto */
+}
+
+
+.timeline-content {
+    flex: 1;
+    /* Ocupa el espacio restante disponible */
+    padding-left: 20px; 
+    /* Espacio a la izquierda del contenido */
+    position: relative;
+    /* Contexto para el pseudo-elemento del punto (ahora vacío) */
+}
+
+.timeline-content h3 {
+    color: #333;
+    /* Color negro/gris oscuro para los títulos */
+    margin-bottom: 5px;
+    /* Espacio debajo del título */
+    font-weight: 500; 
+    /* Texto con un peso intermedio */
+}
+
+/* ===== PIE DE PÁGINA ===== */
+.footer {
+    text-align: center;
+    /* Centra el botón */
+    margin-top: 40px;
+    /* Espacio arriba del pie de página */
+}
+
+.btn {
+    display: inline-block;
+    /* Permite dimensionar como bloque pero en línea */
+    background-color: #333; 
+    /* Color de fondo negro/gris oscuro para el botón */
+    color: white;
+    /* Texto blanco */
+    padding: 12px 24px;
+    /* Espacio interno del botón */
+    border-radius: 6px;
+    /* Esquinas redondeadas */
+    text-decoration: none;
+    /* Elimina el subrayado del enlace */
+    font-weight: 600;
+    /* Texto en negrita */
+    transition: all 0.3s ease;
+    /* Transición suave para efectos hover */
+}
+
+.btn:hover {
+    background-color: #222; 
+    /* Color negro más oscuro al pasar el mouse */
+    transform: translateY(-2px);
+    /* Efecto de elevación */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    /* Sombra más pronunciada al hover */
+}
+
+/* ===== DISEÑO RESPONSIVE ===== */
+@media (max-width: 768px) {
+    /* Estilos que se aplican cuando la pantalla es menor a 768px */
+    
+    .container {
+        padding: 20px;
+        /* Reduce el padding en móviles */
+    }
+    
+    h1 {
+        font-size: 2rem;
+        /* Reduce el tamaño del título en móviles */
+    }
+    
+    .timeline {
+        padding-left: 0;
+        /* Elimina el padding-left para móvil */
+    }
+    
+    .timeline::before {
+        left: 20px;
+        /* Ajusta la posición de la línea en móviles */
+    }
+    
+    .timeline-item {
+        flex-direction: column;
+        /* Cambia a disposición vertical en móviles */
+    }
+    
+    .timeline-date {
+        width: 100%;
+        /* Ocupa todo el ancho disponible */
+        text-align: left;
+        /* Alinea el texto a la izquierda */
+        padding-right: 0;
+        /* Elimina el padding derecho */
+        padding-left: 40px;
+        /* Padding izquierdo para alinear con el contenido */
+        line-height: 1.6; 
+        /* Restaura el espaciado entre líneas para móvil */
+        margin-bottom: 5px;
+        /* Espacio debajo de la fecha */
+    }
+    
+    .timeline-date::after {
+        right: auto; 
+        /* Deshabilita el right forzado */
+        left: 25px;
+        /* Posiciona el punto a la izquierda de la fecha en móvil */
+        top: 8px;
+        /* Ajuste vertical para móvil */
+    }
+
+    .timeline-content {
+        padding-left: 40px;
+        /* Ajusta el padding izquierdo */
+    }
+}
